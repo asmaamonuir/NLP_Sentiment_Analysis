@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+tensorflow
+torch
+transformers
+datasets
+accelerate
+safetensors
+joblib
